@@ -18,3 +18,6 @@ dist/
 mediassist.db
 /uploads/
 /data_local/
+
+# Internal spec / project-instructions file — kept local, not published.
+/Claude.md
