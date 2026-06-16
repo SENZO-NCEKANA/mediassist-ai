@@ -1,0 +1,31 @@
+{
+  "_note": "Curated adult reference ranges (SI units) for the MVP. Ranges vary by lab/assay/population. Replace via the LabReferenceSource interface with a validated source.",
+  "aliases": {
+    "creat": "creatinine",
+    "cr": "creatinine",
+    "k": "potassium",
+    "k+": "potassium",
+    "na": "sodium",
+    "na+": "sodium",
+    "hb": "haemoglobin",
+    "hgb": "haemoglobin",
+    "hemoglobin": "haemoglobin",
+    "wbc": "white cell count",
+    "wcc": "white cell count",
+    "plt": "platelets",
+    "glu": "glucose",
+    "crp": "c-reactive protein"
+  },
+  "tests": {
+    "creatinine": {"unit": "umol/L", "low": 60, "high": 110, "critical_high": 400},
+    "potassium": {"unit": "mmol/L", "low": 3.5, "high": 5.0, "critical_low": 2.5, "critical_high": 6.5},
+    "sodium": {"unit": "mmol/L", "low": 135, "high": 145, "critical_low": 120, "critical_high": 160},
+    "haemoglobin": {"unit": "g/dL", "low": 12.0, "high": 17.0, "critical_low": 7.0},
+    "white cell count": {"unit": "x10^9/L", "low": 4.0, "high": 11.0, "critical_low": 1.0, "critical_high": 30.0},
+    "platelets": {"unit": "x10^9/L", "low": 150, "high": 400, "critical_low": 20, "critical_high": 1000},
+    "glucose": {"unit": "mmol/L", "low": 3.9, "high": 7.8, "critical_low": 2.5, "critical_high": 25.0},
+    "c-reactive protein": {"unit": "mg/L", "low": 0, "high": 5},
+    "urea": {"unit": "mmol/L", "low": 2.5, "high": 7.8},
+    "inr": {"unit": "", "low": 0.8, "high": 1.2, "critical_high": 5.0}
+  }
+}

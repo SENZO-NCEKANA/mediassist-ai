@@ -1,0 +1,83 @@
+{
+  "_note": "Curated local dataset for the MVP. NOT exhaustive. Absence of a pair here is NOT a guarantee of safety. Replace with a real source (RxNorm/SAHPRA) via the DrugInteractionSource interface.",
+  "aliases": {
+    "coumadin": "warfarin",
+    "asa": "aspirin",
+    "acetylsalicylic acid": "aspirin",
+    "brufen": "ibuprofen",
+    "lipitor": "atorvastatin",
+    "zocor": "simvastatin",
+    "septran": "trimethoprim-sulfamethoxazole",
+    "bactrim": "trimethoprim-sulfamethoxazole",
+    "cotrimoxazole": "trimethoprim-sulfamethoxazole",
+    "glucophage": "metformin"
+  },
+  "interactions": [
+    {
+      "drug_a": "warfarin",
+      "drug_b": "aspirin",
+      "severity": "SEVERE",
+      "recommendation": "Markedly increased bleeding risk. Avoid combination or monitor INR and for bleeding closely; clinician review required."
+    },
+    {
+      "drug_a": "warfarin",
+      "drug_b": "ibuprofen",
+      "severity": "SEVERE",
+      "recommendation": "NSAID increases GI bleeding risk with warfarin. Avoid; consider paracetamol. Clinician review required."
+    },
+    {
+      "drug_a": "warfarin",
+      "drug_b": "amiodarone",
+      "severity": "SEVERE",
+      "recommendation": "Amiodarone potentiates warfarin; reduce warfarin dose and monitor INR closely."
+    },
+    {
+      "drug_a": "warfarin",
+      "drug_b": "trimethoprim-sulfamethoxazole",
+      "severity": "SEVERE",
+      "recommendation": "Potentiates anticoagulation; high bleeding risk. Monitor INR or choose an alternative antibiotic."
+    },
+    {
+      "drug_a": "simvastatin",
+      "drug_b": "clarithromycin",
+      "severity": "CONTRAINDICATED",
+      "recommendation": "Risk of rhabdomyolysis. Withhold simvastatin during clarithromycin course."
+    },
+    {
+      "drug_a": "simvastatin",
+      "drug_b": "amiodarone",
+      "severity": "MODERATE",
+      "recommendation": "Increased myopathy risk. Limit simvastatin dose (max 20 mg) and monitor for muscle symptoms."
+    },
+    {
+      "drug_a": "methotrexate",
+      "drug_b": "trimethoprim-sulfamethoxazole",
+      "severity": "CONTRAINDICATED",
+      "recommendation": "Additive antifolate effect; risk of severe myelosuppression. Avoid combination."
+    },
+    {
+      "drug_a": "lisinopril",
+      "drug_b": "spironolactone",
+      "severity": "MODERATE",
+      "recommendation": "Risk of hyperkalaemia. Monitor serum potassium and renal function."
+    },
+    {
+      "drug_a": "digoxin",
+      "drug_b": "amiodarone",
+      "severity": "MODERATE",
+      "recommendation": "Amiodarone raises digoxin levels. Reduce digoxin dose and monitor levels."
+    },
+    {
+      "drug_a": "sertraline",
+      "drug_b": "tramadol",
+      "severity": "MODERATE",
+      "recommendation": "Serotonin syndrome risk. Monitor for agitation, hyperthermia, clonus."
+    },
+    {
+      "drug_a": "metformin",
+      "drug_b": "iodinated contrast",
+      "severity": "MODERATE",
+      "recommendation": "Risk of lactic acidosis with renal impairment. Withhold metformin around contrast administration."
+    }
+  ]
+}

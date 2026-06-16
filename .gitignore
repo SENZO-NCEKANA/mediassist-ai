@@ -1,0 +1,20 @@
+# Environments
+.venv/
+venv/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Local data — may contain PHI. Never commit.
+*.db
+mediassist.db
+/uploads/
+/data_local/

@@ -1,0 +1,20 @@
+services:
+  api:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      # Provide these via your shell or an .env file — never commit real values.
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      MEDIASSIST_MODEL: ${MEDIASSIST_MODEL:-claude-opus-4-8}
+      MEDIASSIST_MAX_ITERATIONS: ${MEDIASSIST_MAX_ITERATIONS:-20}
+      MEDIASSIST_ENCRYPTION_KEY: ${MEDIASSIST_ENCRYPTION_KEY:-}
+      MEDIASSIST_API_KEY: ${MEDIASSIST_API_KEY:-}
+      MEDIASSIST_DATABASE_URL: sqlite:////data/mediassist.db
+    volumes:
+      - mediassist-data:/data
+
+volumes:
+  mediassist-data:

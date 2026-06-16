@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mediassist"
+version = "1.0.0"
+description = "Clinical Discharge Summary Agent — generates clinician-reviewed discharge summary DRAFTS from unstructured healthcare records."
+readme = "README.md"
+requires-python = ">=3.12"
+authors = [{ name = "MediAssist AI" }]
+dependencies = [
+    "pydantic>=2.6",
+    "pydantic-settings>=2.2",
+    "anthropic>=0.40",
+    "fastapi>=0.110",
+    "uvicorn>=0.29",
+    "sqlalchemy>=2.0",
+    "pdfplumber>=0.11",
+    "cryptography>=42.0",
+    "typer>=0.12",
+    "python-multipart>=0.0.9",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-cov>=5.0",
+]
+
+[project.scripts]
+mediassist = "mediassist.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+mediassist = ["llm/prompts/*.md", "tools/data/*.json"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+filterwarnings = [
+    # Third-party: Starlette's TestClient notes its httpx dependency. Not ours.
+    "ignore:Using `httpx` with `starlette.testclient` is deprecated",
+]
+
+[tool.ruff]
+line-length = 88
+
+[tool.ruff.lint]
+# E501 (line length) is governed by line-length above (88).
+select = ["E", "F", "I"]
+
+[tool.flake8]
+max-line-length = 88
